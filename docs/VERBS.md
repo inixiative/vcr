@@ -4,7 +4,7 @@ Every operation `@inixiative/vcr` performs has one verb, one public name per res
 and one implementation. `tests/verbs.test.ts` enforces that every exported symbol across all six
 entry points (`src/index.ts`, `src/scrub/index.ts`, `src/http/index.ts`, `src/process/index.ts`,
 `src/websocket/index.ts`, `src/freshness/index.ts`) is documented here, no stale symbols remain in
-this file, no public export uses the banned `get*` prefix (`R-2026-11-17-07`), and no closed-product
+this file, no public export uses the banned `get*` prefix, and no closed-product
 names appear in public source or docs.
 
 ## Core recorder, session, transport, and errors (`src/core/`)
@@ -86,7 +86,7 @@ Constants: `jsonRpcLineProtocol`.
 | fetch | `fetchCliVersion` | Invokes a CLI binary to resolve its installed version string matching a semver or custom regex. |
 | fetch | `fetchHttpVersion` | Resolves an upstream service version from a URL via custom extractor, response header, or SHA-256 body digest. |
 | fetch | `fetchInstalledVersions` | Resolves installed versions for a list of CLI binaries, omitting those not installed in the current environment. |
-| compare | `compareVersions` | Compares two numeric dotted version strings (`-1`, `0`, or `1`). |
+| compare | `compareVersions` | Compares two SemVer, ISO-date, or dotted version strings (`-1`, `0`, or `1`). |
 | look up | `policyPathForDirectory` | Returns the path to `policy.json` inside a fixtures directory. |
 | fetch | `fetchFreshnessPolicy` | Reads and validates `policy.json` from a fixtures directory. |
 | write | `writeFreshnessPolicy` | Writes a `FreshnessPolicy` JSON file into a fixtures directory. |
