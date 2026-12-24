@@ -266,6 +266,10 @@ Every runtime export across all six entry points (see [`docs/VERBS.md`](./docs/V
 
 **Footprint (`v0.1.0`):** 5,385 lines (177.3 KB) of production TypeScript across 23 files under `src/`; 2,108 lines (79.0 KB) across 6 test files (50 tests, 311 `expect()` calls); 61.6 KB minified ESM root bundle (`dist/index.js`; subpaths: 19.1 KB `scrub`, 6.7 KB `http`, 6.6 KB `process`, 5.2 KB `websocket`, 31.7 KB `freshness`) with zero runtime dependencies.
 
+## Contributing
+
+Contributions are welcome. Read the [contributing guide](https://github.com/inixiative/.github/blob/main/CONTRIBUTING.md) before you open a pull request. Aron Greenspan and the inixiative project own all inixiative work, and merged contributions become theirs under the contributor agreement.
+
 ## License
 
 MIT
